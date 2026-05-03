@@ -1,5 +1,7 @@
 # hesap_makinesi
 
+!!! ANA KOD LİB İÇERİSİNDEKİ MAIN_DART DOSYASINDADIR.
+
 A new Flutter project.
 
 ## Getting Started
